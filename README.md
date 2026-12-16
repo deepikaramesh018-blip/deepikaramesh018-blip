@@ -1,4 +1,7 @@
-<h1 align="center">Deepika Ramesh ✦</h1>
+<h1 align="center">Deepika Ramesh
+
+
+</h1>
 
 <p align="center"><i>Code with intention. Design with curiosity.</i></p>
 
